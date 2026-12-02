@@ -31,7 +31,7 @@ strip = true
 
 [workspace.dependencies]
 # Canonical ecosystem types (cellMembrane agglutinated forms)
-cellmembrane-types = { path = "../../gardens/cellMembrane/crates/cellmembrane-types" }
+cellmembrane-types = { path = "../../protoKarya/cellMembrane/crates/cellmembrane-types" }
 
 # Async runtime — per-crate feature selection for compile time
 tokio = { version = "1.40", default-features = false }
